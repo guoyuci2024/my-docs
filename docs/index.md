@@ -18,3 +18,5 @@
 ## 本站技术栈
 
 本网站使用 **MkDocs** 和 **Material for MkDocs** 生成，源代码保存在 GitHub 仓库的 `main` 分支，构建结果由 GitHub Actions 自动发布到 `gh-pages` 分支。
+
+本页面用于验证 GitHub Actions 自动部署。
